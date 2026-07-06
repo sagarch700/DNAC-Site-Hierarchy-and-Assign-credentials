@@ -1,0 +1,22 @@
+sites:
+  - name: "AU"
+    parentName: "Global"
+
+  - name: "MEL"
+    parentName: "Global/AU"
+  
+  - name: "C01"
+    parentName: "Global/AU/MEL"
+  
+  - name: "AU_MEL_C01_FB001"
+    parentName: "Global/AU/MEL/C01"
+    buildings:
+      - name: "B001"
+        address: "Docklands, Victoria, Australia"
+        latitude: "-37.820248"
+        longitude: "144.94043"
+      - name: "B002"
+        address: "Batman Street, West Melbourne Victoria 3003, Australia"
+        latitude: "-37.810923"
+        longitude: "144.950611"
+
